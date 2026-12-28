@@ -15,6 +15,10 @@
 
 - Borders keep up with workspace switches. The borders of windows leaving now go before the windows are parked, and the borders of windows arriving appear where the windows land, not in the parking corner. Switching quickly no longer leaves borders around windows already parked (#146).
 
+### Other
+
+- Fork only: builds from this fork never check for updates and leave Check for Updates out of the menu, so upstream's release can't replace them. Before, this applied only to Intel builds, because releases were Apple silicon only.
+
 ## 0.35
 
 **Upgrading to 0.35: no native Spaces on any macOS version.** macOS 27.3 broke the private APIs dinky used to switch Spaces and move windows. With virtual workspaces, you can reliably switch workspaces and move windows between workspaces and displays. **On macOS before 27.3, stay on 0.34 if you need native Spaces.**
